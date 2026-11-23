@@ -1,0 +1,101 @@
+user_id,full_name,username,email,phone,gender,age,city,state,registration_date,account_status,subscription_plan
+USR-1001,Ayaan Sharma,ayaan.sharma45,ayaan.sharma45@yahoo.co.in,+91-7731428289,Female,61,Lucknow,Uttar Pradesh,2026-01-21,Active,Basic
+USR-1002,Vivaan Patel,vivaan.patel37,vivaan.patel37@yahoo.co.in,+91-8655988907,Male,30,Lucknow,Uttar Pradesh,2026-08-23,Active,Basic
+USR-1003,Vikram Mishra,vikram.mishra45,vikram.mishra45@gmail.com,+91-9486430926,Female,39,Ahmedabad,Gujarat,2023-11-15,Active,Pro
+USR-1004,Reyansh Patel,reyansh.patel58,reyansh.patel58@gmail.com,+91-8176355082,Female,20,Lucknow,Uttar Pradesh,2025-07-29,Active,Enterprise
+USR-1005,Nikhil Patel,nikhil.patel80,nikhil.patel80@outlook.com,+91-9717792397,Female,41,Rajkot,Gujarat,2024-01-29,Active,Free
+USR-1006,Navya Reddy,navya.reddy20,navya.reddy20@yahoo.co.in,+91-9839223238,Male,47,Surat,Gujarat,2025-01-17,Active,Free
+USR-1007,Sara Patel,sara.patel87,sara.patel87@yahoo.co.in,+91-8750242087,Male,42,Ahmedabad,Gujarat,2026-08-03,Active,Free
+USR-1008,Rohan Verma,rohan.verma39,rohan.verma39@gmail.com,+91-9637951347,Male,22,Hyderabad,Telangana,2026-03-07,Inactive,Free
+USR-1009,Neha Rao,neha.rao92,neha.rao92@hotmail.com,+91-7468144718,Male,65,Jaipur,Rajasthan,2026-01-08,Active,Basic
+USR-1010,Shruti Rao,shruti.rao56,shruti.rao56@yahoo.co.in,+91-7453276784,Female,21,Indore,Madhya Pradesh,2023-08-13,Active,Free
+USR-1011,Amit Pandey,amit.pandey18,amit.pandey18@hotmail.com,+91-8250488104,Other,51,Ahmedabad,Gujarat,2026-02-07,Inactive,Free
+USR-1012,Ayaan Das,ayaan.das44,ayaan.das44@outlook.com,+91-7365548469,Male,47,Mumbai,Maharashtra,2024-06-23,Pending,Pro
+USR-1013,Pooja Gupta,pooja.gupta90,pooja.gupta90@outlook.com,+91-9757993748,Female,30,Bengaluru,Karnataka,2025-02-04,Inactive,Basic
+USR-1014,Sneha Sharma,sneha.sharma86,sneha.sharma86@outlook.com,+91-8601012552,Male,41,Kochi,Kerala,2024-09-21,Active,Free
+USR-1015,Nandini Patel,nandini.patel20,nandini.patel20@hotmail.com,+91-9673919071,Other,52,Chandigarh,Chandigarh,2023-09-15,Active,Basic
+USR-1016,Meera Kumar,meera.kumar43,meera.kumar43@rediffmail.com,+91-9858789507,Male,31,Kochi,Kerala,2026-01-09,Inactive,Basic
+USR-1017,Riya Rao,riya.rao95,riya.rao95@outlook.com,+91-8435577839,Male,33,Hyderabad,Telangana,2023-05-12,Active,Basic
+USR-1018,Navya Mishra,navya.mishra38,navya.mishra38@gmail.com,+91-7232692719,Male,22,Kochi,Kerala,2023-03-06,Inactive,Free
+USR-1019,Aadhya Shah,aadhya.shah95,aadhya.shah95@hotmail.com,+91-7702080678,Male,54,Rajkot,Gujarat,2025-08-26,Active,Basic
+USR-1020,Rahul Joshi,rahul.joshi22,rahul.joshi22@gmail.com,+91-9159366498,Male,44,Pune,Maharashtra,2023-04-21,Active,Enterprise
+USR-1021,Reyansh Verma,reyansh.verma61,reyansh.verma61@outlook.com,+91-9623324322,Male,30,Jaipur,Rajasthan,2025-07-07,Active,Free
+USR-1022,Suresh Mehta,suresh.mehta19,suresh.mehta19@hotmail.com,+91-9647782132,Male,59,Jaipur,Rajasthan,2023-01-31,Pending,Enterprise
+USR-1023,Aadhya Kumar,aadhya.kumar62,aadhya.kumar62@hotmail.com,+91-8577338016,Female,21,Bengaluru,Karnataka,2025-02-15,Active,Free
+USR-1024,Suresh Reddy,suresh.reddy64,suresh.reddy64@rediffmail.com,+91-9168873788,Male,36,Hyderabad,Telangana,2023-04-30,Active,Basic
+USR-1025,Rohan Verma,rohan.verma16,rohan.verma16@rediffmail.com,+91-8562375909,Female,51,Bengaluru,Karnataka,2023-04-27,Pending,Free
+USR-1026,Diya Patel,diya.patel86,diya.patel86@gmail.com,+91-9212540828,Male,54,Hyderabad,Telangana,2026-03-31,Active,Basic
+USR-1027,Rahul Mishra,rahul.mishra82,rahul.mishra82@rediffmail.com,+91-8036644179,Male,63,Chennai,Tamil Nadu,2024-05-03,Active,Free
+USR-1028,Riya Kulkarni,riya.kulkarni50,riya.kulkarni50@gmail.com,+91-7030570068,Female,54,Delhi,Delhi,2023-05-31,Active,Basic
+USR-1029,Krishna Iyer,krishna.iyer18,krishna.iyer18@yahoo.co.in,+91-8210847353,Male,52,Lucknow,Uttar Pradesh,2024-09-11,Active,Enterprise
+USR-1030,Sneha Sharma,sneha.sharma95,sneha.sharma95@rediffmail.com,+91-7981096951,Male,26,Ahmedabad,Gujarat,2023-08-25,Inactive,Pro
+USR-1031,Ishaan Shah,ishaan.shah46,ishaan.shah46@rediffmail.com,+91-7690154942,Male,58,Indore,Madhya Pradesh,2024-06-24,Active,Free
+USR-1032,Vihaan Patel,vihaan.patel91,vihaan.patel91@hotmail.com,+91-9717646265,Male,39,Chandigarh,Chandigarh,2023-09-25,Active,Free
+USR-1033,Vikram Das,vikram.das64,vikram.das64@rediffmail.com,+91-7031624663,Male,62,Kochi,Kerala,2023-11-02,Active,Pro
+USR-1034,Shruti Das,shruti.das28,shruti.das28@hotmail.com,+91-7417615482,Male,20,Kochi,Kerala,2025-01-02,Active,Free
+USR-1035,Reyansh Iyer,reyansh.iyer81,reyansh.iyer81@hotmail.com,+91-9033730257,Female,33,Indore,Madhya Pradesh,2023-11-29,Pending,Pro
+USR-1036,Rahul Sharma,rahul.sharma32,rahul.sharma32@outlook.com,+91-9563763964,Female,65,Chandigarh,Chandigarh,2024-05-23,Active,Pro
+USR-1037,Reyansh Rao,reyansh.rao14,reyansh.rao14@hotmail.com,+91-7728836158,Female,47,Chennai,Tamil Nadu,2024-09-17,Inactive,Pro
+USR-1038,Navya Sharma,navya.sharma94,navya.sharma94@yahoo.co.in,+91-8305653025,Male,22,Chandigarh,Chandigarh,2024-07-25,Active,Basic
+USR-1039,Kavita Nair,kavita.nair13,kavita.nair13@gmail.com,+91-9873844237,Male,34,Mumbai,Maharashtra,2023-08-11,Active,Free
+USR-1040,Rohan Desai,rohan.desai87,rohan.desai87@rediffmail.com,+91-7378960488,Female,30,Ahmedabad,Gujarat,2023-04-01,Active,Free
+USR-1041,Kavita Joshi,kavita.joshi56,kavita.joshi56@hotmail.com,+91-7229297062,Female,57,Chennai,Tamil Nadu,2026-09-20,Inactive,Pro
+USR-1042,Riya Banerjee,riya.banerjee49,riya.banerjee49@hotmail.com,+91-8068862743,Female,53,Bengaluru,Karnataka,2024-01-28,Active,Enterprise
+USR-1043,Diya Pandey,diya.pandey82,diya.pandey82@outlook.com,+91-8330681819,Female,37,Ahmedabad,Gujarat,2024-03-06,Active,Basic
+USR-1044,Rohan Kulkarni,rohan.kulkarni66,rohan.kulkarni66@hotmail.com,+91-9213838010,Female,65,Bengaluru,Karnataka,2026-09-11,Active,Basic
+USR-1045,Tanvi Nair,tanvi.nair21,tanvi.nair21@yahoo.co.in,+91-9204650687,Male,30,Bengaluru,Karnataka,2023-02-20,Active,Enterprise
+USR-1046,Tanvi Patel,tanvi.patel68,tanvi.patel68@hotmail.com,+91-9903692544,Female,63,Lucknow,Uttar Pradesh,2025-02-25,Active,Free
+USR-1047,Aarav Gupta,aarav.gupta64,aarav.gupta64@yahoo.co.in,+91-7576377889,Male,53,Hyderabad,Telangana,2023-09-06,Active,Pro
+USR-1048,Sneha Das,sneha.das86,sneha.das86@outlook.com,+91-9474868008,Female,64,Kochi,Kerala,2025-10-30,Active,Enterprise
+USR-1049,Vikram Kumar,vikram.kumar70,vikram.kumar70@hotmail.com,+91-7849342406,Female,35,Chandigarh,Chandigarh,2025-12-03,Active,Free
+USR-1050,Vikram Patel,vikram.patel46,vikram.patel46@yahoo.co.in,+91-7890354020,Male,52,Delhi,Delhi,2023-10-11,Active,Free
+USR-1051,Ishaan Joshi,ishaan.joshi18,ishaan.joshi18@hotmail.com,+91-8335653369,Female,44,Mumbai,Maharashtra,2024-02-28,Inactive,Free
+USR-1052,Shruti Sharma,shruti.sharma83,shruti.sharma83@hotmail.com,+91-8562910772,Female,37,Chandigarh,Chandigarh,2025-03-09,Inactive,Enterprise
+USR-1053,Rahul Das,rahul.das79,rahul.das79@rediffmail.com,+91-9941938906,Female,35,Kolkata,West Bengal,2025-09-21,Active,Free
+USR-1054,Siddharth Kumar,siddharth.kumar69,siddharth.kumar69@yahoo.co.in,+91-9039080008,Male,43,Rajkot,Gujarat,2026-03-01,Active,Free
+USR-1055,Amit Singh,amit.singh69,amit.singh69@yahoo.co.in,+91-7164744099,Male,31,Pune,Maharashtra,2024-10-31,Active,Pro
+USR-1056,Sara Desai,sara.desai42,sara.desai42@gmail.com,+91-8541112540,Female,21,Chennai,Tamil Nadu,2024-04-04,Active,Pro
+USR-1057,Aditya Sharma,aditya.sharma41,aditya.sharma41@yahoo.co.in,+91-9749912671,Female,33,Bengaluru,Karnataka,2025-08-27,Active,Basic
+USR-1058,Anika Kulkarni,anika.kulkarni99,anika.kulkarni99@outlook.com,+91-9512958351,Male,56,Lucknow,Uttar Pradesh,2023-08-23,Inactive,Free
+USR-1059,Riya Gupta,riya.gupta84,riya.gupta84@gmail.com,+91-8022285470,Female,42,Kolkata,West Bengal,2024-02-11,Active,Basic
+USR-1060,Aadhya Gupta,aadhya.gupta99,aadhya.gupta99@outlook.com,+91-9786299687,Female,25,Chandigarh,Chandigarh,2026-03-05,Inactive,Free
+USR-1061,Amit Iyer,amit.iyer18,amit.iyer18@rediffmail.com,+91-9121854725,Male,44,Indore,Madhya Pradesh,2025-09-30,Active,Enterprise
+USR-1062,Suresh Singh,suresh.singh65,suresh.singh65@yahoo.co.in,+91-9404578386,Other,35,Rajkot,Gujarat,2026-01-07,Inactive,Basic
+USR-1063,Shruti Shah,shruti.shah51,shruti.shah51@yahoo.co.in,+91-9722121359,Male,46,Hyderabad,Telangana,2025-08-09,Active,Basic
+USR-1064,Kabir Sharma,kabir.sharma73,kabir.sharma73@outlook.com,+91-7595873904,Male,34,Chennai,Tamil Nadu,2024-07-26,Inactive,Pro
+USR-1065,Sara Das,sara.das11,sara.das11@rediffmail.com,+91-7626021221,Male,44,Pune,Maharashtra,2026-02-11,Inactive,Basic
+USR-1066,Neha Kulkarni,neha.kulkarni12,neha.kulkarni12@gmail.com,+91-7964139045,Male,33,Ahmedabad,Gujarat,2026-09-21,Active,Basic
+USR-1067,Sneha Iyer,sneha.iyer64,sneha.iyer64@rediffmail.com,+91-8083956112,Female,35,Ahmedabad,Gujarat,2024-05-29,Active,Pro
+USR-1068,Rohan Gupta,rohan.gupta78,rohan.gupta78@yahoo.co.in,+91-7627638361,Female,35,Lucknow,Uttar Pradesh,2026-04-22,Pending,Basic
+USR-1069,Ira Gupta,ira.gupta34,ira.gupta34@outlook.com,+91-7745457301,Male,18,Lucknow,Uttar Pradesh,2025-12-29,Active,Free
+USR-1070,Vihaan Das,vihaan.das47,vihaan.das47@yahoo.co.in,+91-9090174340,Male,18,Rajkot,Gujarat,2024-08-05,Active,Basic
+USR-1071,Diya Verma,diya.verma42,diya.verma42@hotmail.com,+91-7373818564,Male,22,Rajkot,Gujarat,2026-07-13,Active,Free
+USR-1072,Nandini Reddy,nandini.reddy20,nandini.reddy20@yahoo.co.in,+91-7388183147,Female,56,Rajkot,Gujarat,2026-06-20,Active,Basic
+USR-1073,Vikram Kulkarni,vikram.kulkarni48,vikram.kulkarni48@rediffmail.com,+91-8405150026,Female,21,Rajkot,Gujarat,2023-07-23,Pending,Free
+USR-1074,Anika Shah,anika.shah94,anika.shah94@gmail.com,+91-7514641439,Male,22,Bengaluru,Karnataka,2023-01-06,Active,Basic
+USR-1075,Priya Reddy,priya.reddy14,priya.reddy14@yahoo.co.in,+91-7944047056,Female,47,Delhi,Delhi,2024-04-23,Pending,Pro
+USR-1076,Shruti Joshi,shruti.joshi64,shruti.joshi64@gmail.com,+91-8784439466,Female,35,Indore,Madhya Pradesh,2023-10-19,Active,Free
+USR-1077,Riya Pandey,riya.pandey82,riya.pandey82@outlook.com,+91-8439026299,Male,37,Lucknow,Uttar Pradesh,2025-04-04,Pending,Basic
+USR-1078,Neha Kulkarni,neha.kulkarni20,neha.kulkarni20@rediffmail.com,+91-7130666626,Female,56,Ahmedabad,Gujarat,2023-02-22,Active,Enterprise
+USR-1079,Nandini Mishra,nandini.mishra12,nandini.mishra12@outlook.com,+91-8888215273,Female,29,Pune,Maharashtra,2025-11-28,Active,Enterprise
+USR-1080,Diya Mishra,diya.mishra65,diya.mishra65@hotmail.com,+91-7298971605,Male,39,Chennai,Tamil Nadu,2026-10-04,Active,Free
+USR-1081,Rahul Chatterjee,rahul.chatterjee46,rahul.chatterjee46@hotmail.com,+91-9665882102,Male,23,Chennai,Tamil Nadu,2024-05-31,Active,Enterprise
+USR-1082,Siddharth Banerjee,siddharth.banerjee10,siddharth.banerjee10@rediffmail.com,+91-8513864165,Male,51,Chennai,Tamil Nadu,2026-06-29,Inactive,Basic
+USR-1083,Vihaan Joshi,vihaan.joshi44,vihaan.joshi44@rediffmail.com,+91-7429347752,Male,62,Pune,Maharashtra,2023-09-06,Active,Basic
+USR-1084,Aadhya Kumar,aadhya.kumar49,aadhya.kumar49@rediffmail.com,+91-7044882384,Male,32,Indore,Madhya Pradesh,2023-08-21,Active,Free
+USR-1085,Ishaan Chatterjee,ishaan.chatterjee47,ishaan.chatterjee47@rediffmail.com,+91-9311445838,Male,48,Pune,Maharashtra,2024-05-14,Active,Free
+USR-1086,Pari Pandey,pari.pandey75,pari.pandey75@yahoo.co.in,+91-9831219150,Male,44,Chennai,Tamil Nadu,2025-11-05,Active,Free
+USR-1087,Riya Mishra,riya.mishra84,riya.mishra84@hotmail.com,+91-9835229476,Male,48,Chennai,Tamil Nadu,2024-11-11,Active,Basic
+USR-1088,Suresh Nair,suresh.nair34,suresh.nair34@yahoo.co.in,+91-8873660196,Male,44,Mumbai,Maharashtra,2024-10-13,Active,Pro
+USR-1089,Nikhil Rao,nikhil.rao94,nikhil.rao94@yahoo.co.in,+91-8623014852,Male,55,Chennai,Tamil Nadu,2023-07-25,Inactive,Basic
+USR-1090,Sneha Kulkarni,sneha.kulkarni11,sneha.kulkarni11@yahoo.co.in,+91-8343495823,Other,22,Pune,Maharashtra,2024-06-26,Active,Basic
+USR-1091,Sai Nair,sai.nair96,sai.nair96@rediffmail.com,+91-8245251505,Female,49,Indore,Madhya Pradesh,2026-01-13,Active,Free
+USR-1092,Ira Mehta,ira.mehta21,ira.mehta21@hotmail.com,+91-7322593066,Female,24,Pune,Maharashtra,2023-12-07,Active,Enterprise
+USR-1093,Aditya Nair,aditya.nair17,aditya.nair17@outlook.com,+91-8174659131,Male,33,Jaipur,Rajasthan,2025-04-23,Active,Pro
+USR-1094,Ananya Kumar,ananya.kumar20,ananya.kumar20@rediffmail.com,+91-9853560140,Female,33,Pune,Maharashtra,2026-04-09,Active,Basic
+USR-1095,Myra Kulkarni,myra.kulkarni42,myra.kulkarni42@gmail.com,+91-9945570981,Female,61,Jaipur,Rajasthan,2023-11-20,Active,Enterprise
+USR-1096,Shruti Reddy,shruti.reddy91,shruti.reddy91@hotmail.com,+91-9262042780,Male,37,Hyderabad,Telangana,2025-02-26,Inactive,Free
+USR-1097,Nikhil Mishra,nikhil.mishra55,nikhil.mishra55@rediffmail.com,+91-7969548696,Male,60,Kolkata,West Bengal,2024-07-16,Active,Pro
+USR-1098,Vihaan Pandey,vihaan.pandey73,vihaan.pandey73@outlook.com,+91-9541940162,Female,40,Hyderabad,Telangana,2026-07-27,Active,Free
+USR-1099,Krishna Gupta,krishna.gupta90,krishna.gupta90@gmail.com,+91-8012367779,Male,41,Lucknow,Uttar Pradesh,2023-09-27,Active,Free
+USR-1100,Rahul Kumar,rahul.kumar35,rahul.kumar35@yahoo.co.in,+91-9577280701,Female,41,Jaipur,Rajasthan,2025-10-24,Pending,Pro
