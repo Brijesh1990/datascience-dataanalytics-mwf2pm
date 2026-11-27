@@ -1,0 +1,18 @@
+what is seaborn in python ? 
+seaborn a library in python 
+seaborn is used to create a graph 
+seaborn used python > 3.6.0
+seaborn are used numpy  pandas  matplotlib for creating graph
+seaborn is used to plot a data on graph
+seaborn is used for data visualization on graph
+
+how to install seaborn & check 
+
+python -m pip install seaborn
+python -m pip install matplotlib
+python -m pip install pandas 
+python -m pip install numpy 
+
+check version or very all library
+
+python -m pip show libraryname

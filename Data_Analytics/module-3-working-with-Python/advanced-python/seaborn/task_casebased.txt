@@ -1,0 +1,365 @@
+Python Data Analysis – Case-Based Practical Assignment
+Technologies Allowed
+Pandas: Data manipulation, cleaning, filtering, grouping, aggregation, merging, and pivot tables.
+NumPy: Numerical operations, arrays, statistical calculations, and mathematical functions.
+Matplotlib: Data visualization, subplots, customization, and chart formatting.
+Seaborn: Statistical visualization, distribution plots, categorical plots, and correlation heatmaps.
+
+Important Instructions:
+
+Use only Pandas, NumPy, Matplotlib, and Seaborn.
+Do not use Machine Learning libraries.
+Do not use SQL or other data analysis libraries.
+Perform data cleaning and exploratory data analysis (EDA).
+Every case must include at least 5 meaningful visualizations.
+Write observations and business insights based on your analysis.
+CASE 1: E-Commerce Sales Analysis
+Business Scenario
+
+An e-commerce company wants to understand its sales performance, customer purchasing behavior, product performance, and revenue trends.
+
+You have been provided with an ecommerce_sales.csv dataset containing the following columns:
+
+Column	Description
+Order_ID	Unique order identifier
+Customer_ID	Customer identifier
+Order_Date	Date of purchase
+Product	Product name
+Category	Product category
+Quantity	Number of products purchased
+Unit_Price	Price per product
+Discount	Discount percentage
+Payment_Mode	Payment method
+City	Customer city
+Sales	Total sales amount
+Tasks
+Part A: Data Cleaning
+Load the dataset using Pandas.
+Identify missing values in each column.
+Identify and remove duplicate records.
+Convert Order_Date into datetime format.
+Check for negative quantities and invalid prices.
+Create a new column called Final_Sales after applying discounts.
+Identify outliers in the Sales column using the IQR method.
+Part B: Data Analysis
+Calculate total revenue and total orders.
+Find the top 5 best-selling products by quantity.
+Identify the top 5 revenue-generating products.
+Calculate category-wise revenue.
+Find the city generating the highest revenue.
+Calculate average order value (AOV).
+Identify the most frequently used payment method.
+Calculate monthly revenue.
+Find customers with the highest total spending.
+Calculate the average discount provided in each category.
+Part C: NumPy Tasks
+Convert the Sales column into a NumPy array.
+Calculate mean, median, standard deviation, minimum, and maximum sales.
+Identify sales transactions greater than the average sales.
+Calculate the 25th, 50th, and 75th percentiles.
+Normalize sales values using Min-Max normalization.
+Part D: Visualization
+
+Create the following visualizations:
+
+Monthly revenue trend using a line chart.
+Category-wise revenue using a bar chart.
+Top 10 products by revenue using a horizontal bar chart.
+Sales distribution using a histogram.
+Payment mode distribution using a pie chart.
+Correlation heatmap of numerical columns.
+Business Questions
+Which product category contributes the most revenue?
+Which city should the company focus on for business expansion?
+Does a higher discount appear to increase sales?
+Which month generates the highest revenue?
+What recommendations would you give to improve sales?
+CASE 2: Banking Customer Transaction Analysis
+Business Scenario
+
+A bank wants to analyze customer transactions to understand spending patterns, transaction behavior, and account activity.
+
+Dataset: bank_transactions.csv
+
+Column	Description
+Transaction_ID	Unique transaction ID
+Customer_ID	Customer identifier
+Account_Type	Savings or Current
+Transaction_Date	Transaction date
+Transaction_Type	Credit or Debit
+Amount	Transaction amount
+Branch	Bank branch
+Age	Customer age
+Gender	Customer gender
+Balance	Account balance
+Channel	ATM, Online, Mobile, Branch
+Tasks
+Part A: Data Cleaning
+Load the dataset and inspect its structure.
+Identify missing and duplicate records.
+Convert Transaction_Date into datetime format.
+Check for invalid transaction amounts.
+Identify unusual account balances.
+Create an Age_Group column using appropriate age categories.
+Separate credit and debit transactions.
+Part B: Data Analysis
+Calculate total credit and debit amounts.
+Calculate the average transaction amount.
+Find the branch with the highest transaction volume.
+Identify the most frequently used transaction channel.
+Calculate customer-wise total debit amounts.
+Find the top 10 customers by total transaction value.
+Calculate account-type-wise average balance.
+Find monthly credit and debit totals.
+Compare transaction behavior across genders.
+Calculate the percentage of credit and debit transactions.
+Part C: NumPy Tasks
+Convert transaction amounts into a NumPy array.
+Calculate mean, median, variance, and standard deviation.
+Find transactions above the 90th percentile.
+Calculate the difference between credit and debit totals.
+Create a NumPy array representing transaction categories using numerical encoding.
+Part D: Visualization
+Credit vs. debit transaction comparison.
+Transaction channel distribution.
+Monthly transaction trend.
+Age-group-wise transaction amount using a boxplot.
+Branch-wise transaction volume.
+Correlation heatmap.
+Business Questions
+Which transaction channel is most popular?
+Which branch handles the highest transaction volume?
+Which age group has the highest average transaction amount?
+Are customers spending more than they are depositing?
+What strategies can improve digital banking adoption?
+CASE 3: Hospital Patient and Healthcare Analysis
+Business Scenario
+
+A hospital management team wants to understand patient demographics, admission patterns, treatment costs, and department performance.
+
+Dataset: hospital_data.csv
+
+Column	Description
+Patient_ID	Unique patient ID
+Age	Patient age
+Gender	Patient gender
+Department	Hospital department
+Admission_Date	Admission date
+Discharge_Date	Discharge date
+Diagnosis	Medical diagnosis
+Treatment_Cost	Total treatment cost
+Stay_Days	Number of hospital stay days
+Doctor_ID	Doctor identifier
+Payment_Mode	Payment method
+Patient_Status	Discharged or Referred
+Tasks
+Part A: Data Cleaning
+Load and inspect the dataset.
+Identify missing and duplicate values.
+Convert admission and discharge dates into datetime.
+Check for negative treatment costs.
+Identify invalid patient ages.
+Calculate hospital stay duration using admission and discharge dates.
+Categorize patients into age groups.
+Part B: Data Analysis
+Calculate total patient admissions.
+Find the department with the highest patient count.
+Calculate average treatment cost by department.
+Find the most common diagnosis.
+Calculate average hospital stay duration.
+Identify the department with the longest average patient stay.
+Find the top 10 most expensive treatments.
+Calculate gender-wise patient distribution.
+Analyze monthly admission trends.
+Calculate the relationship between stay duration and treatment cost.
+Part C: NumPy Tasks
+Calculate mean, median, and standard deviation of treatment costs.
+Find patients whose treatment cost exceeds the 75th percentile.
+Calculate the 90th percentile of hospital stay duration.
+Calculate department-wise numerical statistics.
+Use NumPy conditional operations to categorize treatment costs into Low, Medium, and High.
+Part D: Visualization
+Department-wise patient admissions.
+Age distribution using a histogram.
+Treatment cost distribution using a boxplot.
+Monthly admission trends.
+Diagnosis frequency using a count plot.
+Correlation heatmap between numerical variables.
+Business Questions
+Which department receives the highest number of patients?
+Which department has the highest average treatment cost?
+Is a longer hospital stay associated with higher treatment costs?
+Which age group requires the most hospital services?
+How can the hospital improve resource allocation?
+CASE 4: Student Academic Performance Analysis
+Business Scenario
+
+An educational institution wants to evaluate student performance, attendance, subject-wise results, and the relationship between attendance and academic scores.
+
+Dataset: student_performance.csv
+
+Column	Description
+Student_ID	Unique student ID
+Name	Student name
+Gender	Student gender
+Department	Academic department
+Attendance	Attendance percentage
+Maths	Mathematics marks
+Science	Science marks
+English	English marks
+Computer	Computer marks
+Assignment_Score	Assignment marks
+Internal_Score	Internal assessment marks
+Final_Exam	Final examination marks
+Tasks
+Part A: Data Cleaning
+Load the dataset and inspect all columns.
+Find missing and duplicate records.
+Identify marks outside the valid range.
+Handle missing numerical values appropriately.
+Check attendance percentages for invalid values.
+Create a Total_Marks column.
+Create an Average_Marks column.
+Create a Result column based on a passing criterion of 40% average marks.
+Part B: Data Analysis
+Calculate the overall class average.
+Find the top 10 performing students.
+Identify the lowest-performing 10 students.
+Calculate subject-wise average marks.
+Find the department with the highest average score.
+Calculate gender-wise academic performance.
+Find the percentage of students who passed and failed.
+Identify students with attendance below 75%.
+Analyze the relationship between attendance and final exam marks.
+Calculate the percentage of students scoring above 80%.
+Part C: NumPy Tasks
+Convert subject marks into a NumPy matrix.
+Calculate subject-wise mean and standard deviation.
+Find the maximum and minimum marks in each subject.
+Identify students scoring above the overall class average.
+Calculate percentile rankings for student marks.
+Use NumPy conditions to categorize students into:
+Excellent: 85 and above
+Good: 70–84
+Average: 50–69
+Needs Improvement: Below 50
+Part D: Visualization
+Subject-wise average marks using a bar chart.
+Student attendance distribution using a histogram.
+Gender-wise performance using a boxplot.
+Attendance vs. final exam marks using a scatter plot.
+Department-wise student performance.
+Subject correlation heatmap.
+Business Questions
+Which subject has the lowest average performance?
+Does attendance have a relationship with academic performance?
+Which department performs best?
+What percentage of students require academic improvement?
+What strategies can improve student performance?
+CASE 5: Retail Store Inventory and Product Performance Analysis
+Business Scenario
+
+A retail company wants to optimize its inventory, identify profitable products, analyze stock availability, and understand product demand.
+
+Dataset: retail_inventory.csv
+
+Column	Description
+Product_ID	Unique product ID
+Product_Name	Product name
+Category	Product category
+Supplier	Supplier name
+Purchase_Price	Product purchase price
+Selling_Price	Product selling price
+Stock_Quantity	Available stock
+Units_Sold	Units sold
+Reorder_Level	Minimum stock level
+Warehouse	Warehouse location
+Order_Date	Order date
+Returned_Units	Returned products
+Tasks
+Part A: Data Cleaning
+Load the dataset using Pandas.
+Identify missing and duplicate records.
+Check for negative inventory values.
+Identify products with selling prices below purchase prices.
+Convert Order_Date into datetime format.
+Create a ProfitPerUnit column.
+Create a Total_Revenue column.
+Create a Total_Profit column.
+Calculate the Return_Rate for each product.
+Create a Stock_Status column with:
+Out of Stock
+Low Stock
+Sufficient Stock
+Part B: Data Analysis
+Calculate total inventory value.
+Find the top 10 products by revenue.
+Identify the top 10 most profitable products.
+Calculate category-wise revenue and profit.
+Find suppliers providing the highest number of products.
+Identify products requiring immediate restocking.
+Calculate warehouse-wise inventory value.
+Find products with the highest return rates.
+Calculate average profit margin by category.
+Identify products with high sales but low remaining inventory.
+Part C: NumPy Tasks
+Convert stock quantities into a NumPy array.
+Calculate mean, median, and standard deviation of inventory.
+Find products with stock quantities below the average.
+Calculate profit margins using NumPy operations.
+Use NumPy conditional operations to identify products requiring restocking.
+Calculate the 90th percentile of units sold.
+Part D: Visualization
+Category-wise revenue using a bar chart.
+Profit comparison by product category.
+Stock quantity distribution using a histogram.
+Purchase price vs. selling price using a scatter plot.
+Warehouse-wise inventory distribution.
+Stock status distribution using a count plot.
+Product category correlation heatmap for numerical columns.
+Business Questions
+Which product category generates the highest profit?
+Which products should be reordered immediately?
+Which supplier contributes the most inventory?
+Which products have the highest return rate?
+How can the company reduce inventory costs while maintaining product availability?
+Final Submission Requirements
+
+For each of the five case studies, submit:
+
+Python Notebook (.ipynb)
+Complete source code.
+Data cleaning.
+Data analysis.
+NumPy calculations.
+Matplotlib visualizations.
+Seaborn visualizations.
+Dataset (.csv)
+Use the provided dataset or create a realistic synthetic dataset for each case.
+Analysis Report (.pdf)
+Key findings.
+Important visualizations.
+Business insights.
+Recommendations.
+Evaluation Criteria
+Evaluation Component	Marks
+Data Loading and Understanding	10
+Data Cleaning and Preprocessing	15
+Pandas Operations	20
+NumPy Operations	15
+Matplotlib Visualizations	15
+Seaborn Visualizations	15
+Business Insights and Conclusions	10
+Total	100
+Final Challenge
+
+After completing all five cases, answer the following:
+
+Which case required the most complex data cleaning?
+Which case involved the most numerical analysis?
+Which visualization techniques were most useful for identifying patterns?
+How does Pandas simplify data analysis compared to working with basic Python lists?
+How does NumPy improve numerical computation?
+What are the key differences between Matplotlib and Seaborn?
+
+Note: This assignment is designed to test practical data analysis skills using only Pandas, NumPy, Matplotlib, and Seaborn. No machine learning, predictive modeling, or advanced AI techniques are required.
