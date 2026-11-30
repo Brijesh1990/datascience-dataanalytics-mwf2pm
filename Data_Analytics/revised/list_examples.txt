@@ -1,0 +1,1 @@
+hey i am using python list it is mutable and stored data using[]
