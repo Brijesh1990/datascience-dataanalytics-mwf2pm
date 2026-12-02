@@ -1,0 +1,14 @@
+{
+    "id": 1001,
+    "name": "het kumar",
+    "age": 35,
+    "department": "IT",
+    "salary": 25500,
+    "skills": [
+        "DA",
+        "DS",
+        "Machine Leaning",
+        "LLM",
+        "Agentic Ai"
+    ]
+}
